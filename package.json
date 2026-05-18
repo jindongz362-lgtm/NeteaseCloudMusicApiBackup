@@ -65,6 +65,7 @@
     "data"
   ],
   "dependencies": {
+    "@vercel/speed-insights": "^2.0.0",
     "axios": "^1.2.2",
     "crypto-js": "^4.2.0",
     "express": "^4.17.1",

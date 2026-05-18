@@ -12,6 +12,10 @@
   <div id="info" class="info"></div>
   <script src="https://fastly.jsdelivr.net/npm/axios@0.26.1/dist/axios.min.js
     "></script>
+  <script type="module">
+    import { injectSpeedInsights } from 'https://cdn.jsdelivr.net/npm/@vercel/speed-insights@2.0.0/dist/index.mjs';
+    injectSpeedInsights();
+  </script>
   <script>
     async function login() {
       let timer

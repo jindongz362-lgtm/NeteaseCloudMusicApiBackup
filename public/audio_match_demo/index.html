@@ -65,6 +65,10 @@
 <script src="./afp.wasm.js"></script>
 <script src="./afp.js"></script>
 <script type="module">
+  import { injectSpeedInsights } from 'https://cdn.jsdelivr.net/npm/@vercel/speed-insights@2.0.0/dist/index.mjs';
+  injectSpeedInsights();
+</script>
+<script type="module">
   const duration = 3
 
   let audioCtx, recorderNode, micSourceNode

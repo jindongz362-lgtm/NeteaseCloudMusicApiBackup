@@ -37,6 +37,10 @@
 
   <script src="https://fastly.jsdelivr.net/npm/axios"></script>
   <script src="https://fastly.jsdelivr.net/npm/vue@3"></script>
+  <script type="module">
+    import { injectSpeedInsights } from 'https://cdn.jsdelivr.net/npm/@vercel/speed-insights@2.0.0/dist/index.mjs';
+    injectSpeedInsights();
+  </script>
 
   <script>
     const app = Vue.createApp({
